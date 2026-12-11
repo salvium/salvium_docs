@@ -1,6 +1,6 @@
 # Salvium Docs Website
 
-This repository contains the official documentation for [Salvium](https://salvium.io), a privacy-focused cryptocurrency. It is built using [MkDocs](https://www.mkdocs.org/) with the [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) theme.
+This repository contains the official documentation for [Salvium](https://www.salvium.network), a privacy-focused cryptocurrency. It is built using [MkDocs](https://www.mkdocs.org/) with the [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) theme.
 
 ## Local Development
 
@@ -34,7 +34,7 @@ The output will be in the `site/` directory.
 
 The site is deployed via GitHub Pages at:
 
-🔗 https://docs.salvium.io
+🔗 https://docs.salvium.network
 
 Ensure your `mkdocs.yml` file is configured with the correct `site_url` and theme settings.
 

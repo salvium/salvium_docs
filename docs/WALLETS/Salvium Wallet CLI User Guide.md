@@ -15,7 +15,7 @@ Welcome to the Salvium CLI (Command Line Interface) wallet guide. This comprehen
 
 ### Download and Install
 
-1. Visit the download page [salvium.io/downloads/](https://salvium.io/downloads/)
+1. Visit the [official download page](https://www.salvium.network/download/)
 2. Choose the appropriate version for your operating system
 3. Download binary, unzip and save salvium-wallet-cli.exe in an appropriate folder. Do not use a system folder.
 
@@ -25,7 +25,7 @@ Many antivirus programs may flag the Salvium CLI wallet as potentially unwanted 
 
 1. Add wallet file to Anti Virus exceptions list.
 2. Allow salvium-wallet-cli through firewall.
-3. For more information see this knowledge base post: [Antivirus and Firewall Settings](https://salvium.io/salvium-knowledge-base/antivirus-and-firewall-settings/)
+3. For more information see [Antivirus and Firewall Settings](Antivirus%20and%20Firewall%20Settings.md).
 
 ### First Launch
 
@@ -57,7 +57,7 @@ You do not need to install salvium-wallet-cli.exe, simply run the application fr
 
 ### Daemon Synchronization
 
-* Using remote node: `salvium-wallet-cli --daemon-address node.salvium.io:12345`
+* Using remote node: `salvium-wallet-cli --daemon-address seed1.salvium.network:19081`
 * Using local node: Ensure salviumd is running first, then start the wallet
 
 ### Wallet Synchronization
@@ -130,7 +130,7 @@ Salvium introduces staking capabilities:
 For users who need to manage multiple accounts, the wallet offers exchange mode:
 1. Start wallet with `salvium-wallet-cli --exchange-mode`
 2. Use `account` commands to manage multiple accounts
-3. For more information, see [Exchange Mode in Salvium CLI Wallet](https://salvium.io/salvium-knowledge-base/exchange-mode-in-salvium-cli-wallet/)
+3. For more information, see [Exchange Mode in Salvium CLI Wallet](Exchange%20Mode%20in%20Salvium%20CLI%20Wallet.md).
 
 ### Wallet RPC Interface
 

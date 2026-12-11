@@ -1,6 +1,9 @@
-# Project Team and History
+# Project Leadership and History
 
-Salvium is developed by a team of anonymous experts who bring a wealth of experience from the realms of decentralized finance (DeFi), blockchain technology, and applied cryptography. The team's members are pioneers in implementing advanced cryptographic techniques to ensure transaction privacy and security.
+## Current Leadership
+
+**TallGuy955** is the project lead and maintainer. Salvium is developed in the
+open with contributions from its community and independent contributors.
 
 ## History
 

@@ -133,7 +133,7 @@ Use admonition blocks for important information:
 
 ```markdown
 [GUI Wallet Guide](../WALLETS/Salvium%20GUI%20Wallet%20Guide.md)
-[Official Website](https://salvium.io)
+[Official Website](https://www.salvium.network)
 ```
 
 ### Images

@@ -23,7 +23,7 @@ Use for unique digital items — art, certificates, collectibles, in-game assets
   "schema_version": "2.0.0",
   "nft": {
     "image": "ipfs://QmXxx...",
-    "external_url": "https://salvium.io/nft/genesis",
+    "external_url": "https://www.salvium.network/nft/genesis",
     "attributes": [
       { "trait_type": "Edition", "value": "Genesis" },
       { "trait_type": "Year",    "value": 2026, "display_type": "number" }

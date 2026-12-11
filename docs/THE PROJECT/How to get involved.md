@@ -16,7 +16,7 @@ Salvium is more than just a cryptocurrency – it's a dynamic and growing commun
 * Help identify and fix bugs
 * Propose and implement new features
 * Improve documentation
-* Visit our GitHub repository: https://github.com/somerandomcryptoguy/salvium/
+* Visit our GitHub repository: https://github.com/salvium/salvium/
 
 ### Engage with Our Community:
 * Join discussions on feature proposals

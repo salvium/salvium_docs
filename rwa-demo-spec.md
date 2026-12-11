@@ -420,10 +420,10 @@ After creation, `CreatePage` stores `{tx_hash, fee, ticker}` in `sessionStorage`
 | Tailwind PostCSS error | Tailwind v4 moved PostCSS plugin to `@tailwindcss/postcss` | Downgraded to `tailwindcss@3` |
 | PostCSS config not loading | `"type":"module"` in `package.json` causes `.js` config files to be treated as ESM; PostCSS loads config as CommonJS | Renamed `postcss.config.js` → `postcss.config.cjs` and `tailwind.config.js` → `tailwind.config.cjs`, changed `export default` to `module.exports` |
 
-**Branding (aligned to salvium.io):**
+**Branding (aligned to www.salvium.network):**
 - Background: `#1e1e1e` (matches site)
 - Primary: `#00bfa5`, primary-dark: `#009688`
-- Fonts: Inter (body) + Josefin Sans (headings) — same as salvium.io
+- Fonts: Inter (body) + Josefin Sans (headings) — same as www.salvium.network
 - Border radius: 4px flat throughout
 - Primary button: `linear-gradient(135deg, #00bfa5, #009688)` with `translateY(-2px)` hover
 - Cards: `linear-gradient(to bottom, rgba(40,40,40,0.95), rgba(30,30,30,0.98))`

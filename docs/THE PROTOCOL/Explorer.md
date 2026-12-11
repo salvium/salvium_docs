@@ -2,7 +2,7 @@
 
 The Salvium Explorer is a web-based tool that allows users to browse the Salvium blockchain. It provides comprehensive details about blocks, transactions, addresses, and other essential blockchain metrics. The explorer is an essential resource for users to verify transactions, explore wallet balances, and check the status of the network.
 
-[http://explorer.salvium.io](http://explorer.salvium.io)
+[https://explorer.salvium.network](https://explorer.salvium.network)
 
 ## Key Features
 

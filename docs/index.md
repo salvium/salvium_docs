@@ -58,6 +58,6 @@ Stay up to date with the latest developments:
 
 We're here to help! Choose the best option for you:
 
-- [:octicons-comment-discussion-24: Join our Discord](https://discord.gg/salvium)
-- [:octicons-paper-airplane-24: Telegram Community](https://t.me/salvium)
+- [:octicons-comment-discussion-24: Join our Discord](https://discord.gg/kmTbGGnp2)
+- [:octicons-paper-airplane-24: Telegram Community](https://t.me/salviumcommunity)
 - [:octicons-search-24: Use the search bar above to find specific topics]()

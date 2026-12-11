@@ -27,8 +27,6 @@ These modifications result in:
 * **Wider Distribution**: Extended emission duration allows more participants to acquire SAL through mining.
 * **Balanced Incentives**: The modified schedule aims to maintain strong mining incentives over a longer period.
 
-![](https://salvium.io/wp-content/uploads/2024/07/Salvium-Emissions-Curve.png)
-
 ## Tail Emissions
 
 Like Monero, Salvium implements a tail emission to ensure long-term mining incentives and maintain network security.

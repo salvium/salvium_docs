@@ -2,8 +2,6 @@
 
 The project is funded by a 12.01% pre-mine, which is partially locked. These funds will be allocated to build and operations. Miners and stakers will earn 88% of the total supply, plus tail emissions.
 
-![](https://salvium.io/wp-content/uploads/2024/07/allocation-chart.png)
-
 _Note: Percentages shown are the proportion of Salvium's 184m coins, excluding tail-emissions._
 
 ## Token Allocation Breakdown

@@ -162,7 +162,7 @@ T-CLSAG is specifically designed to enable Carrot addressing (`Ko = xG + yT`), u
 ### Private DeFi Integration
 The dual-secret framework enables:
 - **Confidential Smart Contracts**: Privacy-preserving automated agreements
-- **Private Token Swaps**: Anonymous decentralized exchange functionality  
+- **Private Token Swaps**: Anonymous decentralized exchange functionality
 - **Compliance-Ready Privacy**: Selective disclosure for regulatory requirements
 - **Advanced Staking**: Private yield generation with public verification
 
@@ -236,7 +236,7 @@ The successful development and audit of T-CLSAG positions Salvium at the forefro
 
 - [CLSAG: Concise Linkable Ring Signatures](https://eprint.iacr.org/2019/654.pdf)
 - [Carrot Addressing Specification](https://github.com/jeffro256/carrot/blob/master/carrot.md)
-- [Salvium Technical Documentation](https://salvium.io/docs)
+- [Salvium Technical Documentation](https://docs.salvium.network/)
 - [Ring Signatures in Cryptocurrency](https://web.getmonero.org/resources/research-lab/)
 
 ## Glossary

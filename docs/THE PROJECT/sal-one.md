@@ -9,7 +9,7 @@ Salvium One, the most significant upgrade in our project's history, successfully
 * **Current Required Version:** v1.0.5 or higher
 * **Network Status:** Fully operational with Carrot addresses active
 
-⚠️ **Action Required:** If you haven't upgraded yet, please update to latest version: [Download Latest Version](https://salvium.io/download)
+⚠️ **Action Required:** If you haven't upgraded yet, please update to latest version: [Download Latest Version](https://www.salvium.network/download)
 
 ---
 
@@ -148,10 +148,10 @@ Yes. Both require Carrot addresses. Make sure your infrastructure is updated.
 ## 📚 Resources
 
 * [GitHub v1.0.0 Binaries](https://github.com/salvium/salvium/releases/tag/v1.0.0)
-* [Introducing Salvium One Blog Post](https://salvium.io/blog/2025/09/30/sal-one/)
-* [Explorer](https://explorer.salvium.io/)
+* [Introducing Salvium One Blog Post](https://www.salvium.network/blog/2025/09/30/sal-one/)
+* [Explorer](https://explorer.salvium.network/)
 * [Salvium One White Paper (PDF)](https://github.com/salvium/salvium_library/blob/main/papers/Salvium_One_White_Paper_v1.pdf)
-* [Join the Community on Discord](https://discord.gg/gvbyNQQ86p)
+* [Join the Community on Discord](https://discord.gg/kmTbGGnp2)
 
 ---
 

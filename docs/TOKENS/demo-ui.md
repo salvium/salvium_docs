@@ -7,7 +7,7 @@
 
 The **Salvium RWA/NFT Demo** is a single-page application that shows the full token lifecycle — browse a marketplace of existing tokens, create new ones, and view token details — all backed by a real Salvium testnet.
 
-**Live demo:** [demo.salvium.io](https://demo.salvium.io)
+**Live demo:** [demo.salvium.network](https://demo.salvium.network)
 
 ---
 
@@ -172,13 +172,13 @@ jobs:
 
 In **Settings → Pages**, set the source to **GitHub Actions**.
 
-For a custom domain, add a `CNAME` file to `public/` containing your domain (e.g. `demo.salvium.io`), and add a DNS CNAME record pointing to `<your-github-username>.github.io`.
+For a custom domain, add a `CNAME` file to `public/` containing your domain (e.g. `demo.salvium.network`), and add a DNS CNAME record pointing to `<your-github-username>.github.io`.
 
 Update `vite.config.ts` depending on how you deploy:
 
 | Scenario | `base` value |
 |----------|-------------|
-| Custom domain (`demo.salvium.io`) | `'/'` |
+| Custom domain (`demo.salvium.network`) | `'/'` |
 | GitHub Pages subdirectory (`user.github.io/repo-name`) | `'/repo-name/'` |
 
 The demo uses `HashRouter` (`/#/create`, `/#/token/PROP`) so all routes work correctly on static hosting without server-side redirects.

@@ -15,7 +15,7 @@ Welcome to the Salvium GUI (Graphical User Interface) wallet guide. This compreh
 
 ### Download and Install
 
-1. Visit the download page [salvium.io/downloads/](https://salvium.io/downloads/)
+1. Visit the [official download page](https://www.salvium.network/download/)
 2. Choose the appropriate version for your operating system
 3. Download binary, unzip and save salvium-wallet-gui.exe in an appropriate folder. Do not use a system folder.
 
@@ -25,7 +25,7 @@ Many antivirus programs may flag the Salvium GUI wallet as potentially unwanted 
 
 1. Add wallet file to Anti Virus exceptions list.
 2. Allow salvium-wallet-gui through firewall.
-3. For more information see this knowledge base post: [Antivirus and Firewall Settings](https://salvium.io/salvium-knowledge-base/antivirus-and-firewall-settings/)
+3. For more information see [Antivirus and Firewall Settings](Antivirus%20and%20Firewall%20Settings.md).
 
 ### First Launch
 

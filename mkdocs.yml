@@ -1,7 +1,7 @@
 site_name: Salvium Documentation
 site_description: Detailed documentation of Salvium
-site_author: Salvium Team
-site_url: https://docs.salvium.io/
+site_author: Salvium Project
+site_url: https://docs.salvium.network/
 
 # Repository
 repo_name: salvium/salvium_docs
@@ -57,7 +57,7 @@ nav:
     - Overview: THE PROJECT/What is Salvium.md
     - Compliance: THE PROJECT/Compliance Statement.md
     - Roadmap: THE PROJECT/Project Roadmap.md
-    - Team: THE PROJECT/Project Team and History.md
+    - Leadership & History: THE PROJECT/Project Team and History.md
     - Community: THE PROJECT/How to get involved.md
     - Litepaper: THE PROJECT/Salvium Litepaper.md
     - Getting Started: THE PROJECT/Get Started with Salvium.md
@@ -133,16 +133,19 @@ extra:
   generator: false
   social:
     - icon: fontawesome/solid/globe
-      link: https://salvium.io
+      link: https://www.salvium.network
       name: Website ↗
     - icon: fontawesome/solid/cube
-      link: https://explorer.salvium.io
+      link: https://explorer.salvium.network
       name: Explorer ↗
     - icon: fontawesome/brands/github
       link: https://github.com/salvium
       name: GitHub
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/SalviumNetworx
+      name: SalviumNetwork (@SalviumNetworx)
     - icon: fontawesome/brands/discord
-      link: https://discord.gg/salvium
+      link: https://discord.gg/kmTbGGnp2
       name: Discord
     - icon: fontawesome/brands/telegram
       link: https://t.me/salviumcommunity

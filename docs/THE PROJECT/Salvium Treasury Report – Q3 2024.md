@@ -6,7 +6,7 @@ This report provides an update on Salvium's treasury activities for Q3 2024 (Jul
 
 ## Treasury Unlock Schedule
 
-As outlined in our lite paper, 15.6 million SAL (8.48% of the total supply) were pre-mined for operational funding, to be unlocked in 24 monthly installments of 650,000 SAL each. Q3 consisted of 3 x 650k unlocks totalling 1.95m Sal. However - as per the August update, 650k has been locked for another 2 years. See this post for further details. [https://salvium.io/treasury-aug24/](https://salvium.io/treasury-aug24/)
+As outlined in our lite paper, 15.6 million SAL (8.48% of the total supply) were pre-mined for operational funding, to be unlocked in 24 monthly installments of 650,000 SAL each. Q3 consisted of 3 x 650k unlocks totalling 1.95m Sal. However - as per the August update, 650k has been locked for another 2 years. See this post for further details. [https://www.salvium.network/treasury-aug24/](https://www.salvium.network/treasury-aug24/)
 
 ## Q3 Summary
 

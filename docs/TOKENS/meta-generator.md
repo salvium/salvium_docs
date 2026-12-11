@@ -2,7 +2,7 @@
 
 The **Salvium Meta Generator** is a web application that builds correctly structured, hex-encoded metadata for Salvium token creation. It removes the need to hand-craft JSON and compute hashes manually.
 
-**Live tool:** [meta-generator.salvium.io](https://meta-generator.salvium.io) *(or run locally — see below)*
+**Live tool:** [meta-generator.salvium.network](https://meta-generator.salvium.network) *(or run locally — see below)*
 
 ---
 

@@ -14,7 +14,7 @@ Many antivirus programs may flag the Salvium binaries as potentially unwanted so
      * **Bitdefender:** Protection > Antivirus > Settings > Exclusions
 
 2. **Safe Download:**
-   * Always download the Salvium binaries from the official website (salvium.io).
+   * Always download the Salvium binaries from the official website (www.salvium.network).
    * Verify the download's checksum to ensure file integrity.
 
 3. **False Positive Reporting:**
