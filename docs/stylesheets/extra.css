@@ -1,3 +1,24 @@
+@font-face {
+    font-family: "Roboto";
+    src: url("../assets/fonts/roboto-latin-variable.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto Mono";
+    src: url("../assets/fonts/roboto-mono-latin-variable.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+}
+
+:root {
+    --md-text-font: "Roboto";
+    --md-code-font: "Roboto Mono";
+}
+
 /* Clean and simple styles */
 .md-content {
     max-width: 900px;

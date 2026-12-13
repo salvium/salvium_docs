@@ -29,9 +29,7 @@ theme:
     scheme: slate
     primary: teal
     accent: teal
-  font:
-    text: Roboto
-    code: Roboto Mono
+  font: false
   icon:
     repo: fontawesome/brands/github
     admonition:
@@ -142,8 +140,8 @@ extra:
       link: https://github.com/salvium
       name: GitHub
     - icon: fontawesome/brands/x-twitter
-      link: https://x.com/SalviumNetworx
-      name: SalviumNetwork (@SalviumNetworx)
+      link: https://x.com/Salvium_Network
+      name: SalviumNetwork (@Salvium_Network)
     - icon: fontawesome/brands/discord
       link: https://discord.gg/kmTbGGnp2
       name: Discord
