@@ -1,0 +1,99 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+umask 022
+
+staging_root=/var/lib/salvium-deploy/docs
+source_dir="$staging_root/current"
+release_file="$staging_root/.release-id"
+quarantine_root=/var/lib/salvium-publish/docs
+site_root=/var/www/docs.salvium.network
+
+test -f "$release_file"
+test ! -L "$release_file"
+release_id="$(head -c 100 "$release_file")"
+if [[ ! "$release_id" =~ ^[0-9]{8}T[0-9]{6}Z-[0-9a-f]{7,40}$ ]]; then
+  printf 'Invalid release identifier.\n' >&2
+  exit 1
+fi
+
+install -d -o root -g root -m 0700 "$quarantine_root"
+quarantine="$quarantine_root/$release_id-$$"
+test -d "$source_dir"
+test ! -L "$source_dir"
+mv -T "$source_dir" "$quarantine"
+rm -f -- "$release_file"
+cleanup() { rm -rf -- "$quarantine"; }
+trap cleanup EXIT
+test -d "$quarantine"
+test ! -L "$quarantine"
+
+test -s "$quarantine/index.html"
+test -s "$quarantine/sitemap.xml"
+test -f "$quarantine/CNAME"
+[[ "$(tr -d '\r\n' <"$quarantine/CNAME")" == docs.salvium.network ]]
+
+unexpected="$(find -P "$quarantine" -xdev -mindepth 1 ! -type f ! -type d -print -quit)"
+if [[ -n "$unexpected" ]]; then
+  printf 'Staged documentation contains an unsupported file type.\n' >&2
+  exit 1
+fi
+
+file_count="$(find "$quarantine" -xdev -type f -printf . | wc -c)"
+byte_count="$(du -sb "$quarantine" | awk '{print $1}')"
+if (( file_count > 10000 || byte_count > 250000000 )); then
+  printf 'Staged documentation exceeds publication limits.\n' >&2
+  exit 1
+fi
+
+if find "$quarantine" -xdev -type f \( \
+  -name '.env*' -o -name '*.pem' -o -name '*.key' -o -name '*.p12' -o -name '*.pfx' \
+  \) -print -quit | grep -q .; then
+  printf 'Staged documentation contains a sensitive filename.\n' >&2
+  exit 1
+fi
+
+if grep -RqsE --binary-files=without-match --exclude='*.pdf' \
+  'x\.com/salvium_io|([a-z0-9-]+\.)?salvium\.io|salvium\.github\.io|discord\.gg/(salvium|gvbyNQQ86p)|googletagmanager\.com|google-analytics\.com' \
+  "$quarantine"; then
+  printf 'Staged documentation contains a retired setting or unexpected tracker.\n' >&2
+  exit 1
+fi
+
+release_root="$site_root/releases"
+release_dir="$release_root/$release_id"
+if [[ -e "$release_dir" ]]; then
+  printf 'Release %s already exists.\n' "$release_id" >&2
+  exit 1
+fi
+
+install -d -o root -g root -m 0755 "$release_root" "$release_dir"
+rsync -a --delete --chown=root:root --chmod=D0755,F0644 \
+  "$quarantine/" "$release_dir/"
+test -s "$release_dir/index.html"
+
+nginx -t
+previous="$(readlink -f "$site_root/current" 2>/dev/null || true)"
+ln -sfn "$release_dir" "$site_root/current.new"
+mv -Tf "$site_root/current.new" "$site_root/current"
+if ! systemctl reload nginx || \
+   ! curl --noproxy '*' -fsS --resolve 'docs.salvium.network:443:127.0.0.1' \
+      https://docs.salvium.network/ >/dev/null; then
+  if [[ -n "$previous" && -d "$previous" ]]; then
+    ln -sfn "$previous" "$site_root/current.rollback"
+    mv -Tf "$site_root/current.rollback" "$site_root/current"
+    systemctl reload nginx || true
+  fi
+  exit 1
+fi
+
+find "$release_root" -mindepth 1 -maxdepth 1 -type d -printf '%T@ %p\n' \
+  | sort -nr \
+  | tail -n +6 \
+  | cut -d' ' -f2- \
+  | while IFS= read -r old_release; do
+      [[ -n "$old_release" ]] && rm -rf -- "$old_release"
+    done
+
+printf 'Published documentation release %s.\n' "$release_id"

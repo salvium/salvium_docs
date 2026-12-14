@@ -32,11 +32,20 @@ The output will be in the `site/` directory.
 
 ## Deployment
 
-The site is deployed via GitHub Pages at:
+The production site is served from VPS1 at:
 
 🔗 https://docs.salvium.network
 
-Ensure your `mkdocs.yml` file is configured with the correct `site_url` and theme settings.
+GitHub Actions performs a read-only build and validation. Production updates
+are built locally from the hash-locked dependency set and published through the
+restricted `salvium-deploy` account:
+
+```bash
+./deploy/deploy-vps1.sh
+```
+
+The publisher creates an immutable, root-owned release and switches the live
+symlink atomically after validating the staged files and Nginx configuration.
 
 ## Contributing
 
